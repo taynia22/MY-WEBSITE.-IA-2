@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - Campbells Trinkets</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    table td {
+      text-align: center;
+      vertical-align: middle;
+      padding: 10px;
+    }
+    table img {
+      border-radius: 5px;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 5px;
+      width: 100px;
+    }
+    table button {
+      padding: 5px 10px;
+      margin-top: 5px;
+      border: none;
+      background-color: #4CAF50;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    table button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campbells Trinkets</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Products</h2>
+
+    <table>
+      <tr>
+        <th>Image</th>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Qty in store</th>
+        <th>Subtotal</th>
+        <th>Discount</th>
+        <th>Total</th>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="images/vintage-vase.jpg" alt="Vintage Vase">
+          <button onclick="addToCart('Vintage Vase', 400)">Add to Cart</button>
+        </td>
+        <td>Vintage Vase</td>
+        <td>$400</td>
+        <td>5</td>
+        <td>$400</td>
+        <td>$0</td>
+        <td>$400</td>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="images/vintage-bookshelf.jpg" alt="Vintage Book Shelf">
+          <button onclick="addToCart('Vintage Book Shelf', 450)">Add to Cart</button>
+        </td>
+        <td>Vintage Book Shelf</td>
+        <td>$450</td>
+        <td>5</td>
+        <td>$450</td>
+        <td>$0</td>
+        <td>$450</td>
+      </tr>
+
+      <tr>
+        <td>
+          <img src="images/vintage-radiohead.jpg" alt="Vintage RadioHead">
+          <button onclick="addToCart('Vintage RadioHead', 500)">Add to Cart</button>
+        </td>
+        <td>Vintage RadioHead</td>
+        <td>$500</td>
+        <td>5</td>
+        <td>$500</td>
+        <td>$0</td>
+        <td>$500</td>
+      </tr>
+     <tr>
+  <td>
+    <img src="images/vintage-plate.jpg" alt="Vintage Plate">
+    <button onclick="addToCart('Vintage Plate', 1200)">Add to Cart</button>
+  </td>
+  <td>Vintage Plate</td>
+  <td>$1200</td>
+  <td>5</td>
+  <td>$1200</td>
+  <td>$0</td>
+  <td>$1200</td>
+</tr>
+
+<tr>
+  <td>
+    <img src="images/vintage-lamp.jpg" alt="Vintage Lamp">
+    <button onclick="addToCart('Vintage Lamp', 350)">Add to Cart</button>
+  </td>
+  <td>Vintage Lamp</td>
+  <td>$350</td>
+  <td>5</td>
+  <td>$350</td>
+  <td>$0</td>
+  <td>$350</td>
+</tr>
+
+<tr>
+  <td>
+    <img src="images/vintage-clock.jpg" alt="Vintage Clock">
+    <button onclick="addToCart('Vintage Clock', 600)">Add to Cart</button>
+  </td>
+  <td>Vintage Clock</td>
+  <td>$600</td>
+  <td>5</td>
+  <td>$600</td>
+  <td>$0</td>
+  <td>$600</td>
+</tr>
+
+<tr>
+  <td>
+    <img src="images/vintage-chair.jpg" alt="Vintage Chair">
+    <button onclick="addToCart('Vintage Chair', 750)">Add to Cart</button>
+  </td>
+  <td>Vintage Chair</td>
+  <td>$750</td>
+  <td>5</td>
+  <td>$750</td>
+  <td>$0</td>
+  <td>$750</td>
+</tr>
+
+<tr>
+  <td>
+    <img src="images/vintage-mirror.jpg" alt="Vintage Mirror">
+    <button onclick="addToCart('Vintage Mirror', 500)">Add to Cart</button>
+  </td>
+  <td>Vintage Mirror</td>
+  <td>$500</td>
+  <td>5</td>
+  <td>$500</td>
+  <td>$0</td>
+  <td>$500</td>
+</tr>
+    </table>
+
+    <!-- Table dynamically populated by JavaScript -->
+    <table id="cartTable"></table>
+
+    <!-- Button to clear the cart -->
+    <button onclick="clearCart()">Clear Cart</button>
+
+  </main>
+
+  <script src="script.js"></script>
+
+  <footer>
+    &copy; 2025 Campbells Trinkets
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- Sets character encoding -->
+  <meta name="viewport" content="width=device width, initial-scale=2.0"> <!-- Responsive layout (note: original kept exactly) -->
+  <title>Checkout - Campbells Trinkets</title>
+  <link rel="stylesheet" href="style.css"> <!-- Links external CSS file -->
+</head>
+<body>
+  <header>
+    <h1>Campbells Trinkets</h1> <!-- Website title -->
+    <nav> <!-- Navigation bar -->
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Checkout</h2> <!-- Page heading -->
+
+   <form id="checkoutForm">
+  <label>Full Name:</label>
+  <input type="text" id="fullName">
+
+  <label>Address:</label>
+  <input type="text" id="address">
+
+  <label>Amount Being Paid:</label>
+  <input type="number" id="amountPaid">
+</form>
+
+<!-- Button that triggers checkout() -->
+<button onclick="checkout()">Confirm Purchase</button>
+
+  <script src="script.js"></script> <!-- Loads JavaScript file -->
+
+  <footer>
+    &copy; 2025 Campbells Trinkets <!-- Footer text -->
+  </footer>
+</body>
+</html>
